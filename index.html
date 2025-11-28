@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <!-- Head = informasjon til nettleseren -->
+    <title>Hjem</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+
+  <body>
+    <!-- Body = innhold til nettsiden -->
+    <header class="header">
+      <img class="logo" alt="Placeholder" src="icons/bracket.png" />
+
+      <nav>
+        <ul class="navList">
+          <a href="">
+            <li>Item</li>
+          </a>
+
+          <a href="">
+            <li>Item</li>
+          </a>
+
+          <a href="">
+            <li>Item</li>
+          </a>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="section hero">
+        <h1>Logg inn</h1>
+        <!-- 
+          Innlogging:
+          - Et element for epost
+          - Et element for passord
+          - Avkryssning for husk meg
+          - Avkryssning for vis passord
+          - Knapp for å bearbeide dataen
+         -->
+        <form>
+          <label for="userEmail" class="block">
+            E-post:
+            <input
+              type="email"
+              name="userEmail"
+              id="userEmail"
+              placeholder="ola@nordmann.no"
+            />
+          </label>
+
+          <label for="userPassword" class="block">
+            Passord:
+            <input type="password" name="userPassword" id="userPassword" />
+          </label>
+
+          <div class="checkboxContainer">
+            <label for="rememberMe">
+              <input type="checkbox" name="rememberMe" id="rememberMe" />
+              Husk meg
+            </label>
+
+            <label for="showPassword">
+              <input type="checkbox" name="showPassword" id="showPassword" />
+              Vis passord
+            </label>
+          </div>
+
+          <button class="submitButton" id="submitButton">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Laget av Julie Hauge</p>
+      <a class="contact" href="https://github.com/julieisobelle">
+        <img src="icons/github.png" alt="Placeholder" />
+        <p>Finn meg på github for å se mer</p>
+      </a>
+    </footer>
+  </body>
+</html>
